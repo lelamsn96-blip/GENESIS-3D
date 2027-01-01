@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "",
+  "Category": "Games",
+  "Description": "GENESIS - A first-person 3D world evolution game.",
+  "Modules": [
+    {
+      "Name": "Genesis",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
